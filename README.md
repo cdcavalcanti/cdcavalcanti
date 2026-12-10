@@ -32,7 +32,7 @@ programando_desde: 2021
 
 Desenvolvedor back-end que junta três coisas: **sistema de gestão, automação e IA**. Escrevo a API, ligo os sistemas e coloco agentes para trabalhar em processos reais. O número vem do banco, a frase vem do modelo, e a resposta não inventa preço.
 
-- 🧠 **IA que não inventa:** RAG preso ao material da empresa, agentes com LangGraph e uma LLM treinada do zero (106 milhões de parâmetros) respondendo leads em produção.
+- 🧠 **IA que não inventa:** RAG preso ao material da empresa, agentes com LangGraph e uma LLM treinada do zero (242 milhões de parâmetros) respondendo leads em produção.
 - ⚙️ **Automação que roda sozinha:** n8n, WhatsApp API e webhooks ligados a qualquer CRM, de mercado ou feito sob medida.
 - 🧱 **Back-end que aguenta produção:** NestJS, Fastify e Python com PostgreSQL, migrations versionadas, filas, permissões por papel e Docker.
 - 🧾 **Motor fiscal brasileiro:** ICMS, ST, DIFAL, PIS/Cofins e já o IBS/CBS da reforma, com NF-e e NFC-e.
