@@ -50,6 +50,7 @@ Quase tudo é privado (de clientes ou meu), então cada projeto tem uma **amostr
 | **Agente SDR no WhatsApp** | Qualifica o lead e passa a conversa para um humano | FastAPI · LangGraph | [▶ ver](https://cdcavalcanti.pages.dev/p/agente-sdr) |
 | **Monitoramento de IAs** | Relatório diário: número do código, texto da IA | FastAPI · LangGraph | [▶ ver](https://cdcavalcanti.pages.dev/p/monitoramento-ias) |
 | **ERP e PDV** | Gestão para PMEs com motor fiscal e NF-e | Fastify · PostgreSQL · RLS | [▶ ver](https://cdcavalcanti.pages.dev/p/erp-pdv) |
+| **Sistema de RH** | Da vaga ao ponto, com as marcações protegidas no banco (em desenvolvimento) | NestJS · React · PostgreSQL + RLS | [▶ ver](https://cdcavalcanti.pages.dev/p/sistema-rh) |
 | **CRM white-label** | Funil de vendas com WhatsApp, um CRM por cliente | NestJS · Prisma | [▶ ver](https://cdcavalcanti.pages.dev/p/crm-white-label) |
 | **Painéis de gestão** | ETL e data warehouse próprios no lugar de um BI | TypeScript · ETL · Docker | [▶ ver](https://cdcavalcanti.pages.dev/p/paineis-de-gestao) |
 
